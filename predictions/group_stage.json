@@ -1,0 +1,509 @@
+{
+  "generated": "2026-06-10",
+  "groups": {
+    "A": [
+      {
+        "team": "Mexico",
+        "group": "A",
+        "predicted_pts": 6.188,
+        "predicted_gf": 4.72,
+        "predicted_ga": 3.06,
+        "predicted_gd": 1.66,
+        "predicted_rank": 1,
+        "advances": true
+      },
+      {
+        "team": "South Korea",
+        "group": "A",
+        "predicted_pts": 4.785,
+        "predicted_gf": 4.153,
+        "predicted_ga": 3.603,
+        "predicted_gd": 0.55,
+        "predicted_rank": 2,
+        "advances": true
+      },
+      {
+        "team": "Czech Republic",
+        "group": "A",
+        "predicted_pts": 3.155,
+        "predicted_gf": 3.519,
+        "predicted_ga": 4.308,
+        "predicted_gd": -0.789,
+        "predicted_rank": 3,
+        "advances": false
+      },
+      {
+        "team": "South Africa",
+        "group": "A",
+        "predicted_pts": 2.337,
+        "predicted_gf": 3.18,
+        "predicted_ga": 4.602,
+        "predicted_gd": -1.421,
+        "predicted_rank": 4,
+        "advances": false
+      }
+    ],
+    "B": [
+      {
+        "team": "Switzerland",
+        "group": "B",
+        "predicted_pts": 5.772,
+        "predicted_gf": 4.551,
+        "predicted_ga": 3.217,
+        "predicted_gd": 1.334,
+        "predicted_rank": 1,
+        "advances": true
+      },
+      {
+        "team": "Canada",
+        "group": "B",
+        "predicted_pts": 5.685,
+        "predicted_gf": 4.513,
+        "predicted_ga": 3.244,
+        "predicted_gd": 1.269,
+        "predicted_rank": 2,
+        "advances": true
+      },
+      {
+        "team": "Bosnia and Herzegovina",
+        "group": "B",
+        "predicted_pts": 3.073,
+        "predicted_gf": 3.464,
+        "predicted_ga": 4.275,
+        "predicted_gd": -0.811,
+        "predicted_rank": 3,
+        "advances": false
+      },
+      {
+        "team": "Qatar",
+        "group": "B",
+        "predicted_pts": 1.862,
+        "predicted_gf": 2.986,
+        "predicted_ga": 4.777,
+        "predicted_gd": -1.792,
+        "predicted_rank": 4,
+        "advances": false
+      }
+    ],
+    "C": [
+      {
+        "team": "Brazil",
+        "group": "C",
+        "predicted_pts": 6.097,
+        "predicted_gf": 4.71,
+        "predicted_ga": 3.175,
+        "predicted_gd": 1.535,
+        "predicted_rank": 1,
+        "advances": true
+      },
+      {
+        "team": "Morocco",
+        "group": "C",
+        "predicted_pts": 5.27,
+        "predicted_gf": 4.367,
+        "predicted_ga": 3.469,
+        "predicted_gd": 0.898,
+        "predicted_rank": 2,
+        "advances": true
+      },
+      {
+        "team": "Scotland",
+        "group": "C",
+        "predicted_pts": 3.196,
+        "predicted_gf": 3.542,
+        "predicted_ga": 4.312,
+        "predicted_gd": -0.77,
+        "predicted_rank": 3,
+        "advances": false
+      },
+      {
+        "team": "Haiti",
+        "group": "C",
+        "predicted_pts": 2.08,
+        "predicted_gf": 3.096,
+        "predicted_ga": 4.759,
+        "predicted_gd": -1.664,
+        "predicted_rank": 4,
+        "advances": false
+      }
+    ],
+    "D": [
+      {
+        "team": "Paraguay",
+        "group": "D",
+        "predicted_pts": 4.907,
+        "predicted_gf": 4.213,
+        "predicted_ga": 3.589,
+        "predicted_gd": 0.625,
+        "predicted_rank": 1,
+        "advances": true
+      },
+      {
+        "team": "Turkey",
+        "group": "D",
+        "predicted_pts": 4.403,
+        "predicted_gf": 4.008,
+        "predicted_ga": 3.781,
+        "predicted_gd": 0.228,
+        "predicted_rank": 2,
+        "advances": true
+      },
+      {
+        "team": "Australia",
+        "group": "D",
+        "predicted_pts": 3.925,
+        "predicted_gf": 3.821,
+        "predicted_ga": 3.984,
+        "predicted_gd": -0.162,
+        "predicted_rank": 3,
+        "advances": false
+      },
+      {
+        "team": "United States",
+        "group": "D",
+        "predicted_pts": 3.334,
+        "predicted_gf": 3.612,
+        "predicted_ga": 4.302,
+        "predicted_gd": -0.69,
+        "predicted_rank": 4,
+        "advances": false
+      }
+    ],
+    "E": [
+      {
+        "team": "Germany",
+        "group": "E",
+        "predicted_pts": 6.007,
+        "predicted_gf": 4.686,
+        "predicted_ga": 3.247,
+        "predicted_gd": 1.439,
+        "predicted_rank": 1,
+        "advances": true
+      },
+      {
+        "team": "Ecuador",
+        "group": "E",
+        "predicted_pts": 5.682,
+        "predicted_gf": 4.525,
+        "predicted_ga": 3.283,
+        "predicted_gd": 1.242,
+        "predicted_rank": 2,
+        "advances": true
+      },
+      {
+        "team": "Ivory Coast",
+        "group": "E",
+        "predicted_pts": 3.259,
+        "predicted_gf": 3.565,
+        "predicted_ga": 4.279,
+        "predicted_gd": -0.714,
+        "predicted_rank": 3,
+        "advances": false
+      },
+      {
+        "team": "Cura\u00e7ao",
+        "group": "E",
+        "predicted_pts": 1.746,
+        "predicted_gf": 2.98,
+        "predicted_ga": 4.947,
+        "predicted_gd": -1.967,
+        "predicted_rank": 4,
+        "advances": false
+      }
+    ],
+    "F": [
+      {
+        "team": "Netherlands",
+        "group": "F",
+        "predicted_pts": 6.049,
+        "predicted_gf": 4.667,
+        "predicted_ga": 3.123,
+        "predicted_gd": 1.544,
+        "predicted_rank": 1,
+        "advances": true
+      },
+      {
+        "team": "Japan",
+        "group": "F",
+        "predicted_pts": 5.609,
+        "predicted_gf": 4.48,
+        "predicted_ga": 3.267,
+        "predicted_gd": 1.213,
+        "predicted_rank": 2,
+        "advances": true
+      },
+      {
+        "team": "Tunisia",
+        "group": "F",
+        "predicted_pts": 2.473,
+        "predicted_gf": 3.238,
+        "predicted_ga": 4.558,
+        "predicted_gd": -1.32,
+        "predicted_rank": 3,
+        "advances": false
+      },
+      {
+        "team": "Sweden",
+        "group": "F",
+        "predicted_pts": 2.364,
+        "predicted_gf": 3.21,
+        "predicted_ga": 4.648,
+        "predicted_gd": -1.437,
+        "predicted_rank": 4,
+        "advances": false
+      }
+    ],
+    "G": [
+      {
+        "team": "Belgium",
+        "group": "G",
+        "predicted_pts": 6.13,
+        "predicted_gf": 4.73,
+        "predicted_ga": 3.184,
+        "predicted_gd": 1.547,
+        "predicted_rank": 1,
+        "advances": true
+      },
+      {
+        "team": "Iran",
+        "group": "G",
+        "predicted_pts": 4.619,
+        "predicted_gf": 4.098,
+        "predicted_ga": 3.704,
+        "predicted_gd": 0.394,
+        "predicted_rank": 2,
+        "advances": true
+      },
+      {
+        "team": "Egypt",
+        "group": "G",
+        "predicted_pts": 3.68,
+        "predicted_gf": 3.714,
+        "predicted_ga": 4.056,
+        "predicted_gd": -0.342,
+        "predicted_rank": 3,
+        "advances": false
+      },
+      {
+        "team": "New Zealand",
+        "group": "G",
+        "predicted_pts": 2.174,
+        "predicted_gf": 3.139,
+        "predicted_ga": 4.738,
+        "predicted_gd": -1.6,
+        "predicted_rank": 4,
+        "advances": false
+      }
+    ],
+    "H": [
+      {
+        "team": "Spain",
+        "group": "H",
+        "predicted_pts": 7.412,
+        "predicted_gf": 5.237,
+        "predicted_ga": 2.651,
+        "predicted_gd": 2.585,
+        "predicted_rank": 1,
+        "advances": true
+      },
+      {
+        "team": "Uruguay",
+        "group": "H",
+        "predicted_pts": 4.706,
+        "predicted_gf": 4.14,
+        "predicted_ga": 3.691,
+        "predicted_gd": 0.449,
+        "predicted_rank": 2,
+        "advances": true
+      },
+      {
+        "team": "Saudi Arabia",
+        "group": "H",
+        "predicted_pts": 2.284,
+        "predicted_gf": 3.184,
+        "predicted_ga": 4.696,
+        "predicted_gd": -1.512,
+        "predicted_rank": 3,
+        "advances": false
+      },
+      {
+        "team": "Cape Verde",
+        "group": "H",
+        "predicted_pts": 2.282,
+        "predicted_gf": 3.187,
+        "predicted_ga": 4.709,
+        "predicted_gd": -1.523,
+        "predicted_rank": 4,
+        "advances": false
+      }
+    ],
+    "I": [
+      {
+        "team": "France",
+        "group": "I",
+        "predicted_pts": 6.505,
+        "predicted_gf": 4.867,
+        "predicted_ga": 2.994,
+        "predicted_gd": 1.873,
+        "predicted_rank": 1,
+        "advances": true
+      },
+      {
+        "team": "Norway",
+        "group": "I",
+        "predicted_pts": 4.279,
+        "predicted_gf": 3.953,
+        "predicted_ga": 3.812,
+        "predicted_gd": 0.141,
+        "predicted_rank": 2,
+        "advances": true
+      },
+      {
+        "team": "Senegal",
+        "group": "I",
+        "predicted_pts": 3.654,
+        "predicted_gf": 3.717,
+        "predicted_ga": 4.104,
+        "predicted_gd": -0.387,
+        "predicted_rank": 3,
+        "advances": false
+      },
+      {
+        "team": "Iraq",
+        "group": "I",
+        "predicted_pts": 2.088,
+        "predicted_gf": 3.084,
+        "predicted_ga": 4.711,
+        "predicted_gd": -1.627,
+        "predicted_rank": 4,
+        "advances": false
+      }
+    ],
+    "J": [
+      {
+        "team": "Argentina",
+        "group": "J",
+        "predicted_pts": 7.015,
+        "predicted_gf": 5.078,
+        "predicted_ga": 2.811,
+        "predicted_gd": 2.267,
+        "predicted_rank": 1,
+        "advances": true
+      },
+      {
+        "team": "Algeria",
+        "group": "J",
+        "predicted_pts": 4.071,
+        "predicted_gf": 3.876,
+        "predicted_ga": 3.916,
+        "predicted_gd": -0.039,
+        "predicted_rank": 2,
+        "advances": true
+      },
+      {
+        "team": "Austria",
+        "group": "J",
+        "predicted_pts": 3.595,
+        "predicted_gf": 3.687,
+        "predicted_ga": 4.108,
+        "predicted_gd": -0.421,
+        "predicted_rank": 3,
+        "advances": false
+      },
+      {
+        "team": "Jordan",
+        "group": "J",
+        "predicted_pts": 1.936,
+        "predicted_gf": 3.052,
+        "predicted_ga": 4.859,
+        "predicted_gd": -1.807,
+        "predicted_rank": 4,
+        "advances": false
+      }
+    ],
+    "K": [
+      {
+        "team": "Portugal",
+        "group": "K",
+        "predicted_pts": 5.627,
+        "predicted_gf": 4.503,
+        "predicted_ga": 3.305,
+        "predicted_gd": 1.198,
+        "predicted_rank": 1,
+        "advances": true
+      },
+      {
+        "team": "Colombia",
+        "group": "K",
+        "predicted_pts": 4.922,
+        "predicted_gf": 4.207,
+        "predicted_ga": 3.544,
+        "predicted_gd": 0.663,
+        "predicted_rank": 2,
+        "advances": true
+      },
+      {
+        "team": "Uzbekistan",
+        "group": "K",
+        "predicted_pts": 3.025,
+        "predicted_gf": 3.444,
+        "predicted_ga": 4.292,
+        "predicted_gd": -0.848,
+        "predicted_rank": 3,
+        "advances": false
+      },
+      {
+        "team": "DR Congo",
+        "group": "K",
+        "predicted_pts": 2.804,
+        "predicted_gf": 3.349,
+        "predicted_ga": 4.362,
+        "predicted_gd": -1.012,
+        "predicted_rank": 4,
+        "advances": false
+      }
+    ],
+    "L": [
+      {
+        "team": "England",
+        "group": "L",
+        "predicted_pts": 6.933,
+        "predicted_gf": 5.034,
+        "predicted_ga": 2.809,
+        "predicted_gd": 2.225,
+        "predicted_rank": 1,
+        "advances": true
+      },
+      {
+        "team": "Croatia",
+        "group": "L",
+        "predicted_pts": 5.019,
+        "predicted_gf": 4.281,
+        "predicted_ga": 3.613,
+        "predicted_gd": 0.668,
+        "predicted_rank": 2,
+        "advances": true
+      },
+      {
+        "team": "Panama",
+        "group": "L",
+        "predicted_pts": 2.871,
+        "predicted_gf": 3.427,
+        "predicted_ga": 4.488,
+        "predicted_gd": -1.06,
+        "predicted_rank": 3,
+        "advances": false
+      },
+      {
+        "team": "Ghana",
+        "group": "L",
+        "predicted_pts": 1.91,
+        "predicted_gf": 3.044,
+        "predicted_ga": 4.877,
+        "predicted_gd": -1.833,
+        "predicted_rank": 4,
+        "advances": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "generated": "2026-06-10",
+  "champion": "Spain",
+  "model": "ML ensemble (withheld)",
+  "knockout": {
+    "R32": [
+      {
+        "team_a": "Mexico",
+        "team_b": "Canada",
+        "predicted_winner": "Mexico",
+        "win_probability": 0.634
+      },
+      {
+        "team_a": "Switzerland",
+        "team_b": "Morocco",
+        "predicted_winner": "Switzerland",
+        "win_probability": 0.514
+      },
+      {
+        "team_a": "Brazil",
+        "team_b": "Turkey",
+        "predicted_winner": "Brazil",
+        "win_probability": 0.623
+      },
+      {
+        "team_a": "Paraguay",
+        "team_b": "Ecuador",
+        "predicted_winner": "Ecuador",
+        "win_probability": 0.548
+      },
+      {
+        "team_a": "Germany",
+        "team_b": "Japan",
+        "predicted_winner": "Germany",
+        "win_probability": 0.549
+      },
+      {
+        "team_a": "Netherlands",
+        "team_b": "Iran",
+        "predicted_winner": "Netherlands",
+        "win_probability": 0.655
+      },
+      {
+        "team_a": "Belgium",
+        "team_b": "Uruguay",
+        "predicted_winner": "Belgium",
+        "win_probability": 0.591
+      },
+      {
+        "team_a": "Spain",
+        "team_b": "Norway",
+        "predicted_winner": "Spain",
+        "win_probability": 0.765
+      },
+      {
+        "team_a": "France",
+        "team_b": "Algeria",
+        "predicted_winner": "France",
+        "win_probability": 0.762
+      },
+      {
+        "team_a": "Argentina",
+        "team_b": "Colombia",
+        "predicted_winner": "Argentina",
+        "win_probability": 0.689
+      },
+      {
+        "team_a": "Portugal",
+        "team_b": "Croatia",
+        "predicted_winner": "Portugal",
+        "win_probability": 0.653
+      },
+      {
+        "team_a": "England",
+        "team_b": "South Korea",
+        "predicted_winner": "England",
+        "win_probability": 0.751
+      },
+      {
+        "team_a": "Australia",
+        "team_b": "Egypt",
+        "predicted_winner": "Australia",
+        "win_probability": 0.641
+      },
+      {
+        "team_a": "Senegal",
+        "team_b": "Austria",
+        "predicted_winner": "Senegal",
+        "win_probability": 0.595
+      },
+      {
+        "team_a": "Ivory Coast",
+        "team_b": "Scotland",
+        "predicted_winner": "Scotland",
+        "win_probability": 0.532
+      },
+      {
+        "team_a": "Czech Republic",
+        "team_b": "Bosnia and Herzegovina",
+        "predicted_winner": "Czech Republic",
+        "win_probability": 0.646
+      }
+    ],
+    "R16": [
+      {
+        "team_a": "Mexico",
+        "team_b": "Switzerland",
+        "predicted_winner": "Mexico",
+        "win_probability": 0.574
+      },
+      {
+        "team_a": "Brazil",
+        "team_b": "Ecuador",
+        "predicted_winner": "Brazil",
+        "win_probability": 0.551
+      },
+      {
+        "team_a": "Germany",
+        "team_b": "Netherlands",
+        "predicted_winner": "Germany",
+        "win_probability": 0.532
+      },
+      {
+        "team_a": "Belgium",
+        "team_b": "Spain",
+        "predicted_winner": "Spain",
+        "win_probability": 0.708
+      },
+      {
+        "team_a": "France",
+        "team_b": "Argentina",
+        "predicted_winner": "France",
+        "win_probability": 0.507
+      },
+      {
+        "team_a": "Portugal",
+        "team_b": "England",
+        "predicted_winner": "England",
+        "win_probability": 0.575
+      },
+      {
+        "team_a": "Australia",
+        "team_b": "Senegal",
+        "predicted_winner": "Australia",
+        "win_probability": 0.6
+      },
+      {
+        "team_a": "Scotland",
+        "team_b": "Czech Republic",
+        "predicted_winner": "Scotland",
+        "win_probability": 0.654
+      }
+    ],
+    "QF": [
+      {
+        "team_a": "Mexico",
+        "team_b": "Brazil",
+        "predicted_winner": "Brazil",
+        "win_probability": 0.51
+      },
+      {
+        "team_a": "Germany",
+        "team_b": "Spain",
+        "predicted_winner": "Spain",
+        "win_probability": 0.682
+      },
+      {
+        "team_a": "France",
+        "team_b": "England",
+        "predicted_winner": "France",
+        "win_probability": 0.569
+      },
+      {
+        "team_a": "Australia",
+        "team_b": "Scotland",
+        "predicted_winner": "Australia",
+        "win_probability": 0.617
+      }
+    ],
+    "SF": [
+      {
+        "team_a": "Brazil",
+        "team_b": "Spain",
+        "predicted_winner": "Spain",
+        "win_probability": 0.638
+      },
+      {
+        "team_a": "France",
+        "team_b": "Australia",
+        "predicted_winner": "France",
+        "win_probability": 0.741
+      }
+    ],
+    "Final": [
+      {
+        "team_a": "Spain",
+        "team_b": "France",
+        "predicted_winner": "Spain",
+        "win_probability": 0.686
+      }
+    ]
+  }
+}
